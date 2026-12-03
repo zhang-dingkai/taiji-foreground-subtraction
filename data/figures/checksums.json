@@ -1,0 +1,32 @@
+{
+  "paper": "https://arxiv.org/abs/2612.03439v1",
+  "source_archive": "https://arxiv.org/src/2612.03439v1",
+  "reference_figures": {
+    "1": {
+      "member": "figures/revision_1125/fig_data_overview.pdf",
+      "sha256": "2019f2c00a0d69fea47f61ac27e3700e30d0692ca49e1a9aa5db2554fe83595c"
+    },
+    "6": {
+      "member": "figures/fig_e4_pp.pdf",
+      "sha256": "539a8fe1911c3129d8e65ea1ace303bd2e8acacc339b0bacd4edc24d45302120"
+    },
+    "7": {
+      "member": "figures/fig_generalization_segments.pdf",
+      "sha256": "ac3b37b3a95e2598f7f3a0408118c91b5eef99f2cbbfafe3274fbac8744bd6e4"
+    },
+    "8": {
+      "member": "figures/fig_generalization_pe.pdf",
+      "sha256": "4eb98758e5a7efb5f3ea78b0a7ba329d505d1d347e9c1876e50723670112f2cd"
+    }
+  },
+  "plot_input_sha256": {
+    "fig01/overview.npz": "63afeebe6f15c5cac6b63b963d33e390834dc51279b93ec072d1bef41450d90f",
+    "fig01/window_d.npz": "a9ae0f4a79758023916cf24a848263f2c64efa23d39abe88ee73220cc98bf0df",
+    "fig01/windows_abc.npz": "a06b743e65a13718287ad283a054dfca05afc2311f3f5be8249740c99479e1e1",
+    "fig06/confirmation_pulls.npz": "b101ce3899e0faebab59adcb36220f72192e4e1ada56750afe8daf033f560583",
+    "fig06/systematic_ratios.json": "5205aab3291c1cea2e87e179d1756de23ddcbbb6fba8807599fe9032db51a9ac",
+    "generalization/freq_profile.json": "d04d9dce27125cc32ec4cdfa3f48b680ad666a0e4a791bc2774354d6b10a94bf",
+    "generalization/pe_summary.json": "fef7828442d4274c6baa04582ddb3fceb632d3131c6183577e4af01fdd0115b4",
+    "generalization/segment_summary.json": "0afd0b7d377f726b55f31088ea3ecc03a01daf24df843fe16df4497ae1cdd88f"
+  }
+}
